@@ -1,0 +1,1 @@
+export const sections: string[] = ['about', 'projects', 'skills', 'contact']
